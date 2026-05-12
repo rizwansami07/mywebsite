@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Physics Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0b3d91, #1e88e5);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    nav {
+      background: #072b63;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffd54f;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 50px 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #0b3d91;
+      margin-bottom: 20px;
+    }
+
+    ul {
+      margin-left: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      background: #0b3d91;
+      color: white;
+      padding: 12px 24px;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #1565c0;
+    }
+
+    footer {
+      background: #072b63;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      nav a {
+        display: block;
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Dr. Physics</h1>
+    <p>Quantum Mechanics | Python | Scientific Computing</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section>
+
+    <div class="card" id="about">
+      <h2>About Me</h2>
+      <p>
+        Welcome to my personal website. I am a Physics Teacher and Researcher
+        with expertise in Quantum Mechanics, Computational Physics, Python,
+        and Scientific Computing.
+      </p>
+    </div>
+
+    <div class="card" id="research">
+      <h2>Research Work</h2>
+      <p>
+        My PhD research focused on the role of the atomic nucleus in the
+        generation of attosecond pulses.
+      </p>
+
+      <a class="btn" href="#">
+        View Publications
+      </a>
+    </div>
+
+    <div class="card" id="skills">
+      <h2>Skills</h2>
+
+      <ul>
+        <li>Python Programming</li>
+        <li>Quantum Mechanics</li>
+        <li>Computational Physics</li>
+        <li>Fortran & C++</li>
+        <li>Scientific Writing</li>
+        <li>LaTeX</li>
+      </ul>
+    </div>
+
+    <div class="card" id="contact">
+      <h2>Contact</h2>
+
+      <p>Email: yourname@email.com</p>
+
+      <a class="btn" href="https://github.com/">
+        Visit My GitHub
+      </a>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>© 2026 Dr. Physics Portfolio Website</p>
+  </footer>
+
+</body>
+</html>
